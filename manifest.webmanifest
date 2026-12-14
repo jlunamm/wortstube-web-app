@@ -1,0 +1,16 @@
+{
+  "name": "Wortstube",
+  "short_name": "Wortstube",
+  "description": "Dein persönlicher deutscher Wortschatz – nachschlagen, sammeln, üben.",
+  "lang": "de",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#F5EFE4",
+  "theme_color": "#F5EFE4",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icons/icon-512-maskable.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

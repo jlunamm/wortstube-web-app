@@ -1,0 +1,10 @@
+# Hoja de cálculo con tus palabras: no se sube al repositorio
+*.xlsx
+*.xls
+*.csv
+~$*
+
+# Sistema
+.DS_Store
+Thumbs.db
+desktop.ini

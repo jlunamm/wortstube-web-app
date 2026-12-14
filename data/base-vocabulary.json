@@ -1,0 +1,1926 @@
+[
+ {
+  "type": "noun",
+  "article": "die",
+  "word": "Butter",
+  "plural": "",
+  "genitive": "",
+  "translation": "mantequilla",
+  "level": "A2",
+  "example": "Die Butter ist im Kühlschrank."
+ },
+ {
+  "type": "noun",
+  "article": "das",
+  "word": "Messer",
+  "plural": "Messer",
+  "genitive": "des Messers",
+  "translation": "cuchillo",
+  "level": "A2",
+  "example": "Das Messer ist sehr scharf."
+ },
+ {
+  "type": "noun",
+  "article": "die",
+  "word": "Gabel",
+  "plural": "Gabeln",
+  "genitive": "",
+  "translation": "tenedor",
+  "level": "A2",
+  "example": "Kannst du mir eine Gabel geben?"
+ },
+ {
+  "type": "noun",
+  "article": "der",
+  "word": "Löffel",
+  "plural": "Löffel",
+  "genitive": "des Löffels",
+  "translation": "cuchara",
+  "level": "A2",
+  "example": "Die Suppe isst man mit dem Löffel."
+ },
+ {
+  "type": "noun",
+  "article": "der",
+  "word": "Teller",
+  "plural": "Teller",
+  "genitive": "des Tellers",
+  "translation": "plato",
+  "level": "A2",
+  "example": "Der Teller ist leer."
+ },
+ {
+  "type": "noun",
+  "article": "die",
+  "word": "Schüssel",
+  "plural": "Schüsseln",
+  "genitive": "",
+  "translation": "cuenco, bol",
+  "level": "B1",
+  "example": "Der Salat ist in der Schüssel."
+ },
+ {
+  "type": "noun",
+  "article": "die",
+  "word": "Pfanne",
+  "plural": "Pfannen",
+  "genitive": "",
+  "translation": "sartén",
+  "level": "A2",
+  "example": "Die Pfanne ist noch heiß."
+ },
+ {
+  "type": "noun",
+  "article": "der",
+  "word": "Topf",
+  "plural": "Töpfe",
+  "genitive": "des Topfes",
+  "translation": "olla",
+  "level": "A2",
+  "example": "Im Topf kocht die Suppe."
+ },
+ {
+  "type": "noun",
+  "article": "der",
+  "word": "Herd",
+  "plural": "Herde",
+  "genitive": "des Herdes",
+  "translation": "cocina (fogón)",
+  "level": "A2",
+  "example": "Der Herd ist noch an."
+ },
+ {
+  "type": "noun",
+  "article": "der",
+  "word": "Kühlschrank",
+  "plural": "Kühlschränke",
+  "genitive": "des Kühlschranks",
+  "translation": "nevera",
+  "level": "A2",
+  "example": "Der Kühlschrank ist fast leer."
+ },
+ {
+  "type": "noun",
+  "article": "das",
+  "word": "Waschbecken",
+  "plural": "Waschbecken",
+  "genitive": "des Waschbeckens",
+  "translation": "lavabo",
+  "level": "B1",
+  "example": "Das Waschbecken ist verstopft."
+ },
+ {
+  "type": "noun",
+  "article": "der",
+  "word": "Käse",
+  "plural": "Käse",
+  "genitive": "des Käses",
+  "translation": "queso",
+  "level": "A2",
+  "example": "Der Käse kommt aus der Schweiz."
+ },
+ {
+  "type": "noun",
+  "article": "das",
+  "word": "Gemüse",
+  "plural": "Gemüse",
+  "genitive": "des Gemüses",
+  "translation": "verdura",
+  "level": "A2",
+  "example": "Frisches Gemüse ist gesund."
+ },
+ {
+  "type": "noun",
+  "article": "der",
+  "word": "Honig",
+  "plural": "",
+  "genitive": "des Honigs",
+  "translation": "miel",
+  "level": "A2",
+  "example": "Ich trinke Tee mit Honig."
+ },
+ {
+  "type": "noun",
+  "article": "der",
+  "word": "Spiegel",
+  "plural": "Spiegel",
+  "genitive": "des Spiegels",
+  "translation": "espejo",
+  "level": "A2",
+  "example": "Er schaut in den Spiegel."
+ },
+ {
+  "type": "noun",
+  "article": "das",
+  "word": "Kissen",
+  "plural": "Kissen",
+  "genitive": "des Kissens",
+  "translation": "cojín, almohada",
+  "level": "B1",
+  "example": "Das Kissen ist zu weich."
+ },
+ {
+  "type": "noun",
+  "article": "die",
+  "word": "Decke",
+  "plural": "Decken",
+  "genitive": "",
+  "translation": "manta; techo",
+  "level": "B1",
+  "example": "Die Lampe hängt von der Decke."
+ },
+ {
+  "type": "noun",
+  "article": "der",
+  "word": "Boden",
+  "plural": "Böden",
+  "genitive": "des Bodens",
+  "translation": "suelo",
+  "level": "A2",
+  "example": "Die Schlüssel liegen auf dem Boden."
+ },
+ {
+  "type": "noun",
+  "article": "die",
+  "word": "Wand",
+  "plural": "Wände",
+  "genitive": "",
+  "translation": "pared",
+  "level": "A2",
+  "example": "An der Wand hängt ein Bild."
+ },
+ {
+  "type": "noun",
+  "article": "das",
+  "word": "Dach",
+  "plural": "Dächer",
+  "genitive": "des Daches",
+  "translation": "tejado",
+  "level": "B1",
+  "example": "Das Dach muss repariert werden."
+ },
+ {
+  "type": "noun",
+  "article": "die",
+  "word": "Steckdose",
+  "plural": "Steckdosen",
+  "genitive": "",
+  "translation": "enchufe",
+  "level": "B1",
+  "example": "Wo ist hier eine Steckdose?"
+ },
+ {
+  "type": "noun",
+  "article": "der",
+  "word": "Teppich",
+  "plural": "Teppiche",
+  "genitive": "des Teppichs",
+  "translation": "alfombra",
+  "level": "B1",
+  "example": "Der Teppich ist ein Erbstück."
+ },
+ {
+  "type": "noun",
+  "article": "der",
+  "word": "Balkon",
+  "plural": "Balkone",
+  "genitive": "des Balkons",
+  "translation": "balcón",
+  "level": "A2",
+  "example": "Wir frühstücken auf dem Balkon."
+ },
+ {
+  "type": "noun",
+  "article": "das",
+  "word": "Sofa",
+  "plural": "Sofas",
+  "genitive": "des Sofas",
+  "translation": "sofá",
+  "level": "A2",
+  "example": "Das Sofa ist sehr bequem."
+ },
+ {
+  "type": "noun",
+  "article": "der",
+  "word": "Schlüssel",
+  "plural": "Schlüssel",
+  "genitive": "des Schlüssels",
+  "translation": "llave",
+  "level": "A2",
+  "example": "Ich habe den Schlüssel verloren."
+ },
+ {
+  "type": "noun",
+  "article": "das",
+  "word": "Schloss",
+  "plural": "Schlösser",
+  "genitive": "des Schlosses",
+  "translation": "cerradura; castillo",
+  "level": "B1",
+  "example": "Das Schloss klemmt."
+ },
+ {
+  "type": "noun",
+  "article": "die",
+  "word": "Miete",
+  "plural": "Mieten",
+  "genitive": "",
+  "translation": "alquiler",
+  "level": "A2",
+  "example": "Die Miete ist gestiegen."
+ },
+ {
+  "type": "noun",
+  "article": "die",
+  "word": "Kaution",
+  "plural": "Kautionen",
+  "genitive": "",
+  "translation": "fianza",
+  "level": "B2",
+  "example": "Die Kaution bekommst du beim Auszug zurück."
+ },
+ {
+  "type": "noun",
+  "article": "der",
+  "word": "Rücken",
+  "plural": "Rücken",
+  "genitive": "des Rückens",
+  "translation": "espalda",
+  "level": "A2",
+  "example": "Mir tut der Rücken weh."
+ },
+ {
+  "type": "noun",
+  "article": "das",
+  "word": "Knie",
+  "plural": "Knie",
+  "genitive": "des Knies",
+  "translation": "rodilla",
+  "level": "A2",
+  "example": "Er hat sich das Knie verletzt.",
+  "forms": {
+   "ns": "Knie",
+   "gs": "Knies",
+   "ds": "Knie",
+   "as": "Knie",
+   "np": "Knie",
+   "gp": "Knie",
+   "dp": "Knien",
+   "ap": "Knie"
+  }
+ },
+ {
+  "type": "noun",
+  "article": "die",
+  "word": "Schulter",
+  "plural": "Schultern",
+  "genitive": "",
+  "translation": "hombro",
+  "level": "A2",
+  "example": "Sie legt ihm die Hand auf die Schulter."
+ },
+ {
+  "type": "noun",
+  "article": "der",
+  "word": "Schmerz",
+  "plural": "Schmerzen",
+  "genitive": "des Schmerzes",
+  "translation": "dolor",
+  "level": "B1",
+  "example": "Der Schmerz lässt langsam nach."
+ },
+ {
+  "type": "noun",
+  "article": "das",
+  "word": "Gedächtnis",
+  "plural": "Gedächtnisse",
+  "genitive": "des Gedächtnisses",
+  "translation": "memoria",
+  "level": "B2",
+  "example": "Sie hat ein gutes Gedächtnis."
+ },
+ {
+  "type": "noun",
+  "article": "das",
+  "word": "Gewissen",
+  "plural": "Gewissen",
+  "genitive": "des Gewissens",
+  "translation": "conciencia (moral)",
+  "level": "C1",
+  "example": "Er hat ein schlechtes Gewissen."
+ },
+ {
+  "type": "noun",
+  "article": "der",
+  "word": "Ehrgeiz",
+  "plural": "",
+  "genitive": "des Ehrgeizes",
+  "translation": "ambición",
+  "level": "C1",
+  "example": "Ihr Ehrgeiz ist bewundernswert."
+ },
+ {
+  "type": "noun",
+  "article": "der",
+  "word": "Mut",
+  "plural": "",
+  "genitive": "des Mutes",
+  "translation": "valor, coraje",
+  "level": "B1",
+  "example": "Dazu gehört viel Mut."
+ },
+ {
+  "type": "noun",
+  "article": "die",
+  "word": "Geduld",
+  "plural": "",
+  "genitive": "",
+  "translation": "paciencia",
+  "level": "B1",
+  "example": "Hab ein bisschen Geduld!"
+ },
+ {
+  "type": "noun",
+  "article": "die",
+  "word": "Wut",
+  "plural": "",
+  "genitive": "",
+  "translation": "rabia",
+  "level": "B1",
+  "example": "Die Wut stand ihm ins Gesicht geschrieben."
+ },
+ {
+  "type": "noun",
+  "article": "das",
+  "word": "Vertrauen",
+  "plural": "",
+  "genitive": "des Vertrauens",
+  "translation": "confianza",
+  "level": "B1",
+  "example": "Vertrauen muss man sich verdienen."
+ },
+ {
+  "type": "noun",
+  "article": "die",
+  "word": "Gewohnheit",
+  "plural": "Gewohnheiten",
+  "genitive": "",
+  "translation": "costumbre, hábito",
+  "level": "B1",
+  "example": "Das ist eine alte Gewohnheit von mir."
+ },
+ {
+  "type": "noun",
+  "article": "das",
+  "word": "Ergebnis",
+  "plural": "Ergebnisse",
+  "genitive": "des Ergebnisses",
+  "translation": "resultado",
+  "level": "B1",
+  "example": "Das Ergebnis hat alle überrascht."
+ },
+ {
+  "type": "noun",
+  "article": "die",
+  "word": "Erlaubnis",
+  "plural": "Erlaubnisse",
+  "genitive": "",
+  "translation": "permiso",
+  "level": "B1",
+  "example": "Dafür brauchst du eine Erlaubnis."
+ },
+ {
+  "type": "noun",
+  "article": "das",
+  "word": "Ereignis",
+  "plural": "Ereignisse",
+  "genitive": "des Ereignisses",
+  "translation": "acontecimiento",
+  "level": "B2",
+  "example": "Die Hochzeit war ein großes Ereignis."
+ },
+ {
+  "type": "noun",
+  "article": "das",
+  "word": "Verhältnis",
+  "plural": "Verhältnisse",
+  "genitive": "des Verhältnisses",
+  "translation": "relación; proporción",
+  "level": "B2",
+  "example": "Wir haben ein gutes Verhältnis."
+ },
+ {
+  "type": "noun",
+  "article": "das",
+  "word": "Bedürfnis",
+  "plural": "Bedürfnisse",
+  "genitive": "des Bedürfnisses",
+  "translation": "necesidad",
+  "level": "B2",
+  "example": "Jeder hat das Bedürfnis nach Ruhe."
+ },
+ {
+  "type": "noun",
+  "article": "das",
+  "word": "Vorurteil",
+  "plural": "Vorurteile",
+  "genitive": "des Vorurteils",
+  "translation": "prejuicio",
+  "level": "B2",
+  "example": "Wir sollten Vorurteile abbauen."
+ },
+ {
+  "type": "noun",
+  "article": "das",
+  "word": "Gerücht",
+  "plural": "Gerüchte",
+  "genitive": "des Gerüchts",
+  "translation": "rumor",
+  "level": "C1",
+  "example": "Das ist nur ein Gerücht."
+ },
+ {
+  "type": "noun",
+  "article": "das",
+  "word": "Gehalt",
+  "plural": "Gehälter",
+  "genitive": "des Gehalts",
+  "translation": "sueldo",
+  "level": "B1",
+  "example": "Das Gehalt kommt am Monatsende."
+ },
+ {
+  "type": "noun",
+  "article": "der",
+  "word": "Gehalt",
+  "plural": "Gehalte",
+  "genitive": "des Gehalts",
+  "translation": "contenido (proporción)",
+  "level": "C1",
+  "example": "Der Gehalt an Zucker ist hoch."
+ },
+ {
+  "type": "noun",
+  "article": "der",
+  "word": "Vorteil",
+  "plural": "Vorteile",
+  "genitive": "des Vorteils",
+  "translation": "ventaja",
+  "level": "B1",
+  "example": "Das hat einen großen Vorteil."
+ },
+ {
+  "type": "noun",
+  "article": "der",
+  "word": "Nachteil",
+  "plural": "Nachteile",
+  "genitive": "des Nachteils",
+  "translation": "desventaja",
+  "level": "B1",
+  "example": "Ein Nachteil ist der hohe Preis."
+ },
+ {
+  "type": "noun",
+  "article": "die",
+  "word": "Ursache",
+  "plural": "Ursachen",
+  "genitive": "",
+  "translation": "causa",
+  "level": "B2",
+  "example": "Die Ursache ist noch unklar."
+ },
+ {
+  "type": "noun",
+  "article": "der",
+  "word": "Anlass",
+  "plural": "Anlässe",
+  "genitive": "des Anlasses",
+  "translation": "motivo, ocasión",
+  "level": "B2",
+  "example": "Aus welchem Anlass feiert ihr?"
+ },
+ {
+  "type": "noun",
+  "article": "der",
+  "word": "Zweck",
+  "plural": "Zwecke",
+  "genitive": "des Zwecks",
+  "translation": "finalidad",
+  "level": "B2",
+  "example": "Wozu dient das? Was ist der Zweck?"
+ },
+ {
+  "type": "noun",
+  "article": "die",
+  "word": "Maßnahme",
+  "plural": "Maßnahmen",
+  "genitive": "",
+  "translation": "medida",
+  "level": "B2",
+  "example": "Die Regierung ergreift neue Maßnahmen."
+ },
+ {
+  "type": "noun",
+  "article": "der",
+  "word": "Aufwand",
+  "plural": "",
+  "genitive": "des Aufwands",
+  "translation": "esfuerzo, coste",
+  "level": "B2",
+  "example": "Der Aufwand lohnt sich nicht."
+ },
+ {
+  "type": "noun",
+  "article": "der",
+  "word": "Verdacht",
+  "plural": "",
+  "genitive": "des Verdachts",
+  "translation": "sospecha",
+  "level": "B2",
+  "example": "Der Verdacht fiel auf den Nachbarn."
+ },
+ {
+  "type": "noun",
+  "article": "die",
+  "word": "Behörde",
+  "plural": "Behörden",
+  "genitive": "",
+  "translation": "autoridad, organismo oficial",
+  "level": "B2",
+  "example": "Die Behörde hat den Antrag abgelehnt."
+ },
+ {
+  "type": "noun",
+  "article": "der",
+  "word": "Antrag",
+  "plural": "Anträge",
+  "genitive": "des Antrags",
+  "translation": "solicitud",
+  "level": "B2",
+  "example": "Ich habe den Antrag online gestellt."
+ },
+ {
+  "type": "noun",
+  "article": "die",
+  "word": "Frist",
+  "plural": "Fristen",
+  "genitive": "",
+  "translation": "plazo",
+  "level": "B2",
+  "example": "Die Frist endet am Freitag."
+ },
+ {
+  "type": "noun",
+  "article": "die",
+  "word": "Gebühr",
+  "plural": "Gebühren",
+  "genitive": "",
+  "translation": "tasa, comisión",
+  "level": "B2",
+  "example": "Für den Pass fällt eine Gebühr an."
+ },
+ {
+  "type": "noun",
+  "article": "der",
+  "word": "Vertrag",
+  "plural": "Verträge",
+  "genitive": "des Vertrags",
+  "translation": "contrato",
+  "level": "B1",
+  "example": "Lies den Vertrag genau durch."
+ },
+ {
+  "type": "noun",
+  "article": "die",
+  "word": "Rechnung",
+  "plural": "Rechnungen",
+  "genitive": "",
+  "translation": "factura; cuenta",
+  "level": "A2",
+  "example": "Die Rechnung, bitte!"
+ },
+ {
+  "type": "noun",
+  "article": "der",
+  "word": "Termin",
+  "plural": "Termine",
+  "genitive": "des Termins",
+  "translation": "cita",
+  "level": "A2",
+  "example": "Ich habe morgen einen Termin beim Arzt."
+ },
+ {
+  "type": "noun",
+  "article": "der",
+  "word": "Ausweis",
+  "plural": "Ausweise",
+  "genitive": "des Ausweises",
+  "translation": "documento de identidad",
+  "level": "B1",
+  "example": "Bitte zeigen Sie Ihren Ausweis."
+ },
+ {
+  "type": "noun",
+  "article": "das",
+  "word": "Konto",
+  "plural": "Konten",
+  "genitive": "des Kontos",
+  "translation": "cuenta bancaria",
+  "level": "B1",
+  "example": "Das Geld ist auf meinem Konto."
+ },
+ {
+  "type": "noun",
+  "article": "das",
+  "word": "Gerät",
+  "plural": "Geräte",
+  "genitive": "des Geräts",
+  "translation": "aparato",
+  "level": "B1",
+  "example": "Das Gerät funktioniert nicht mehr."
+ },
+ {
+  "type": "noun",
+  "article": "der",
+  "word": "Gegenstand",
+  "plural": "Gegenstände",
+  "genitive": "des Gegenstands",
+  "translation": "objeto",
+  "level": "B1",
+  "example": "Im Auto lagen mehrere Gegenstände."
+ },
+ {
+  "type": "noun",
+  "article": "das",
+  "word": "Gebäude",
+  "plural": "Gebäude",
+  "genitive": "des Gebäudes",
+  "translation": "edificio",
+  "level": "B1",
+  "example": "Das Gebäude steht unter Denkmalschutz."
+ },
+ {
+  "type": "noun",
+  "article": "das",
+  "word": "Gebirge",
+  "plural": "Gebirge",
+  "genitive": "des Gebirges",
+  "translation": "cordillera",
+  "level": "B2",
+  "example": "Im Gebirge liegt schon Schnee."
+ },
+ {
+  "type": "noun",
+  "article": "der",
+  "word": "Zusammenhang",
+  "plural": "Zusammenhänge",
+  "genitive": "des Zusammenhangs",
+  "translation": "contexto, relación",
+  "level": "B2",
+  "example": "In diesem Zusammenhang ist das wichtig."
+ },
+ {
+  "type": "noun",
+  "article": "die",
+  "word": "Voraussetzung",
+  "plural": "Voraussetzungen",
+  "genitive": "",
+  "translation": "requisito",
+  "level": "B2",
+  "example": "Deutschkenntnisse sind eine Voraussetzung."
+ },
+ {
+  "type": "noun",
+  "article": "der",
+  "word": "Bereich",
+  "plural": "Bereiche",
+  "genitive": "des Bereichs",
+  "translation": "ámbito, área",
+  "level": "B2",
+  "example": "Sie arbeitet im Bereich Marketing."
+ },
+ {
+  "type": "noun",
+  "article": "der",
+  "word": "Umstand",
+  "plural": "Umstände",
+  "genitive": "des Umstands",
+  "translation": "circunstancia",
+  "level": "B2",
+  "example": "Unter diesen Umständen bleibe ich zu Hause."
+ },
+ {
+  "type": "noun",
+  "article": "die",
+  "word": "Herausforderung",
+  "plural": "Herausforderungen",
+  "genitive": "",
+  "translation": "reto, desafío",
+  "level": "B2",
+  "example": "Der neue Job ist eine Herausforderung."
+ },
+ {
+  "type": "noun",
+  "article": "der",
+  "word": "Widerspruch",
+  "plural": "Widersprüche",
+  "genitive": "des Widerspruchs",
+  "translation": "contradicción",
+  "level": "C1",
+  "example": "Das ist ein Widerspruch in sich."
+ },
+ {
+  "type": "noun",
+  "article": "der",
+  "word": "Vorwand",
+  "plural": "Vorwände",
+  "genitive": "des Vorwands",
+  "translation": "pretexto",
+  "level": "C1",
+  "example": "Er kam unter einem Vorwand vorbei."
+ },
+ {
+  "type": "noun",
+  "article": "das",
+  "word": "Ausmaß",
+  "plural": "Ausmaße",
+  "genitive": "des Ausmaßes",
+  "translation": "magnitud, alcance",
+  "level": "C1",
+  "example": "Das Ausmaß der Schäden ist enorm."
+ },
+ {
+  "type": "noun",
+  "article": "die",
+  "word": "Gelassenheit",
+  "plural": "",
+  "genitive": "",
+  "translation": "serenidad",
+  "level": "C1",
+  "example": "Sie reagierte mit großer Gelassenheit."
+ },
+ {
+  "type": "noun",
+  "article": "die",
+  "word": "Rücksicht",
+  "plural": "Rücksichten",
+  "genitive": "",
+  "translation": "consideración",
+  "level": "C1",
+  "example": "Nimm bitte Rücksicht auf die anderen."
+ },
+ {
+  "type": "noun",
+  "article": "das",
+  "word": "Eigentum",
+  "plural": "",
+  "genitive": "des Eigentums",
+  "translation": "propiedad",
+  "level": "B2",
+  "example": "Das Grundstück ist Privateigentum."
+ },
+ {
+  "type": "noun",
+  "article": "der",
+  "word": "Reichtum",
+  "plural": "Reichtümer",
+  "genitive": "des Reichtums",
+  "translation": "riqueza",
+  "level": "C1",
+  "example": "Reichtum allein macht nicht glücklich."
+ },
+ {
+  "type": "noun",
+  "article": "der",
+  "word": "Irrtum",
+  "plural": "Irrtümer",
+  "genitive": "des Irrtums",
+  "translation": "error, equivocación",
+  "level": "B2",
+  "example": "Das war ein Irrtum."
+ },
+ {
+  "type": "noun",
+  "article": "die",
+  "word": "Firma",
+  "plural": "Firmen",
+  "genitive": "",
+  "translation": "empresa",
+  "level": "A2",
+  "example": "Sie arbeitet bei einer kleinen Firma."
+ },
+ {
+  "type": "noun",
+  "article": "das",
+  "word": "Thema",
+  "plural": "Themen",
+  "genitive": "des Themas",
+  "translation": "tema",
+  "level": "A2",
+  "example": "Lass uns das Thema wechseln."
+ },
+ {
+  "type": "noun",
+  "article": "das",
+  "word": "Klima",
+  "plural": "Klimas",
+  "genitive": "des Klimas",
+  "translation": "clima",
+  "level": "B1",
+  "example": "Das Klima hier ist mild."
+ },
+ {
+  "type": "noun",
+  "article": "das",
+  "word": "Datum",
+  "plural": "Daten",
+  "genitive": "des Datums",
+  "translation": "fecha",
+  "level": "A2",
+  "example": "Welches Datum haben wir heute?"
+ },
+ {
+  "type": "noun",
+  "article": "das",
+  "word": "Museum",
+  "plural": "Museen",
+  "genitive": "des Museums",
+  "translation": "museo",
+  "level": "A1",
+  "example": "Das Museum ist montags geschlossen."
+ },
+ {
+  "type": "noun",
+  "article": "das",
+  "word": "Labor",
+  "plural": "Labore",
+  "genitive": "des Labors",
+  "translation": "laboratorio",
+  "level": "B2",
+  "example": "Die Probe geht ins Labor."
+ },
+ {
+  "type": "noun",
+  "article": "der",
+  "word": "Motor",
+  "plural": "Motoren",
+  "genitive": "des Motors",
+  "translation": "motor",
+  "level": "B1",
+  "example": "Der Motor springt nicht an."
+ },
+ {
+  "type": "noun",
+  "article": "das",
+  "word": "Genie",
+  "plural": "Genies",
+  "genitive": "des Genies",
+  "translation": "genio",
+  "level": "C1",
+  "example": "Er ist ein musikalisches Genie."
+ },
+ {
+  "type": "noun",
+  "article": "die",
+  "word": "Energie",
+  "plural": "Energien",
+  "genitive": "",
+  "translation": "energía",
+  "level": "B1",
+  "example": "Ich habe heute keine Energie."
+ },
+ {
+  "type": "noun",
+  "article": "der",
+  "word": "König",
+  "plural": "Könige",
+  "genitive": "des Königs",
+  "translation": "rey",
+  "level": "B1",
+  "example": "Der König hielt eine Rede."
+ },
+ {
+  "type": "noun",
+  "article": "der",
+  "word": "Liebling",
+  "plural": "Lieblinge",
+  "genitive": "des Lieblings",
+  "translation": "favorito; cariño",
+  "level": "B1",
+  "example": "Das ist mein Lieblingsbuch – mein Liebling."
+ },
+ {
+  "type": "noun",
+  "article": "das",
+  "word": "Dokument",
+  "plural": "Dokumente",
+  "genitive": "des Dokuments",
+  "translation": "documento",
+  "level": "B1",
+  "example": "Bitte unterschreiben Sie das Dokument."
+ },
+ {
+  "type": "noun",
+  "article": "der",
+  "word": "Moment",
+  "plural": "Momente",
+  "genitive": "des Moments",
+  "translation": "momento",
+  "level": "A2",
+  "example": "Einen Moment, bitte!"
+ },
+ {
+  "type": "noun",
+  "article": "das",
+  "word": "Mädchen",
+  "plural": "Mädchen",
+  "genitive": "des Mädchens",
+  "translation": "chica",
+  "level": "A1",
+  "example": "Das Mädchen spielt im Garten."
+ },
+ {
+  "type": "noun",
+  "article": "die",
+  "word": "Gesellschaft",
+  "plural": "Gesellschaften",
+  "genitive": "",
+  "translation": "sociedad",
+  "level": "B1",
+  "example": "Die Gesellschaft verändert sich."
+ },
+ {
+  "type": "noun",
+  "article": "der",
+  "word": "See",
+  "plural": "Seen",
+  "genitive": "des Sees",
+  "translation": "lago",
+  "level": "B1",
+  "example": "Im Sommer schwimmen wir im See."
+ },
+ {
+  "type": "noun",
+  "article": "die",
+  "word": "See",
+  "plural": "",
+  "genitive": "",
+  "translation": "mar",
+  "level": "C1",
+  "example": "Bei Sturm ist die See gefährlich."
+ },
+ {
+  "type": "noun",
+  "article": "die",
+  "word": "Band",
+  "plural": "Bands",
+  "genitive": "",
+  "translation": "grupo musical",
+  "level": "B1",
+  "example": "Die Band spielt heute Abend."
+ },
+ {
+  "type": "noun",
+  "article": "das",
+  "word": "Band",
+  "plural": "Bänder",
+  "genitive": "des Bandes",
+  "translation": "cinta; vínculo",
+  "level": "B2",
+  "example": "Zwischen ihnen besteht ein enges Band."
+ },
+ {
+  "type": "noun",
+  "article": "der",
+  "word": "Band",
+  "plural": "Bände",
+  "genitive": "des Bandes",
+  "translation": "tomo, volumen",
+  "level": "C1",
+  "example": "Der zweite Band erscheint im Mai."
+ },
+ {
+  "type": "noun",
+  "article": "der",
+  "word": "Leiter",
+  "plural": "Leiter",
+  "genitive": "des Leiters",
+  "translation": "director, jefe",
+  "level": "B2",
+  "example": "Der Leiter der Abteilung ist im Urlaub."
+ },
+ {
+  "type": "noun",
+  "article": "die",
+  "word": "Leiter",
+  "plural": "Leitern",
+  "genitive": "",
+  "translation": "escalera de mano",
+  "level": "B2",
+  "example": "Er steigt auf die Leiter."
+ },
+ {
+  "type": "noun",
+  "article": "die",
+  "word": "Steuer",
+  "plural": "Steuern",
+  "genitive": "",
+  "translation": "impuesto",
+  "level": "B1",
+  "example": "Die Steuern sind dieses Jahr gestiegen."
+ },
+ {
+  "type": "noun",
+  "article": "das",
+  "word": "Steuer",
+  "plural": "Steuer",
+  "genitive": "des Steuers",
+  "translation": "volante, timón",
+  "level": "C1",
+  "example": "Wer sitzt am Steuer?"
+ },
+ {
+  "type": "noun",
+  "article": "der",
+  "word": "Kiefer",
+  "plural": "Kiefer",
+  "genitive": "des Kiefers",
+  "translation": "mandíbula",
+  "level": "C1",
+  "example": "Der Zahnarzt röntgt den Kiefer."
+ },
+ {
+  "type": "noun",
+  "article": "die",
+  "word": "Kiefer",
+  "plural": "Kiefern",
+  "genitive": "",
+  "translation": "pino",
+  "level": "C1",
+  "example": "Im Wald stehen vor allem Kiefern."
+ },
+ {
+  "type": "noun",
+  "article": "der",
+  "word": "Nachbar",
+  "plural": "Nachbarn",
+  "genitive": "des Nachbarn",
+  "translation": "vecino",
+  "level": "A2",
+  "example": "Unser Nachbar hilft uns oft.",
+  "forms": {
+   "ns": "Nachbar",
+   "gs": "Nachbarn",
+   "ds": "Nachbarn",
+   "as": "Nachbarn",
+   "np": "Nachbarn",
+   "gp": "Nachbarn",
+   "dp": "Nachbarn",
+   "ap": "Nachbarn"
+  }
+ },
+ {
+  "type": "noun",
+  "article": "der",
+  "word": "Kollege",
+  "plural": "Kollegen",
+  "genitive": "des Kollegen",
+  "translation": "compañero de trabajo",
+  "level": "A2",
+  "example": "Mein Kollege ist heute krank."
+ },
+ {
+  "type": "noun",
+  "article": "der",
+  "word": "Kunde",
+  "plural": "Kunden",
+  "genitive": "des Kunden",
+  "translation": "cliente",
+  "level": "B1",
+  "example": "Der Kunde ist König."
+ },
+ {
+  "type": "noun",
+  "article": "der",
+  "word": "Experte",
+  "plural": "Experten",
+  "genitive": "des Experten",
+  "translation": "experto",
+  "level": "B2",
+  "example": "Wir sollten einen Experten fragen."
+ },
+ {
+  "type": "noun",
+  "article": "der",
+  "word": "Mensch",
+  "plural": "Menschen",
+  "genitive": "des Menschen",
+  "translation": "ser humano, persona",
+  "level": "A1",
+  "example": "Jeder Mensch ist anders.",
+  "forms": {
+   "ns": "Mensch",
+   "gs": "Menschen",
+   "ds": "Menschen",
+   "as": "Menschen",
+   "np": "Menschen",
+   "gp": "Menschen",
+   "dp": "Menschen",
+   "ap": "Menschen"
+  }
+ },
+ {
+  "type": "noun",
+  "article": "der",
+  "word": "Name",
+  "plural": "Namen",
+  "genitive": "des Namens",
+  "translation": "nombre",
+  "level": "A1",
+  "example": "Wie war noch mal dein Name?",
+  "forms": {
+   "ns": "Name",
+   "gs": "Namens",
+   "ds": "Namen",
+   "as": "Namen",
+   "np": "Namen",
+   "gp": "Namen",
+   "dp": "Namen",
+   "ap": "Namen"
+  }
+ },
+ {
+  "type": "noun",
+  "article": "der",
+  "word": "Gedanke",
+  "plural": "Gedanken",
+  "genitive": "des Gedankens",
+  "translation": "pensamiento",
+  "level": "B1",
+  "example": "Der Gedanke lässt mich nicht los.",
+  "forms": {
+   "ns": "Gedanke",
+   "gs": "Gedankens",
+   "ds": "Gedanken",
+   "as": "Gedanken",
+   "np": "Gedanken",
+   "gp": "Gedanken",
+   "dp": "Gedanken",
+   "ap": "Gedanken"
+  }
+ },
+ {
+  "type": "noun",
+  "article": "das",
+  "word": "Herz",
+  "plural": "Herzen",
+  "genitive": "des Herzens",
+  "translation": "corazón",
+  "level": "A2",
+  "example": "Das liegt mir sehr am Herzen.",
+  "forms": {
+   "ns": "Herz",
+   "gs": "Herzens",
+   "ds": "Herzen",
+   "as": "Herz",
+   "np": "Herzen",
+   "gp": "Herzen",
+   "dp": "Herzen",
+   "ap": "Herzen"
+  }
+ },
+ {
+  "type": "verb",
+  "word": "sich verlassen",
+  "present": "verlässt sich",
+  "preterite": "verließ sich",
+  "perfect": "hat sich verlassen",
+  "preposition": "auf + Akk",
+  "translation": "fiarse de, contar con",
+  "level": "B2",
+  "example": "Auf sie kann man sich immer verlassen."
+ },
+ {
+  "type": "verb",
+  "word": "sich bewerben",
+  "present": "bewirbt sich",
+  "preterite": "bewarb sich",
+  "perfect": "hat sich beworben",
+  "preposition": "um + Akk",
+  "translation": "solicitar (un puesto)",
+  "level": "B1",
+  "example": "Er bewirbt sich um eine Stelle in Berlin."
+ },
+ {
+  "type": "verb",
+  "word": "sich beschweren",
+  "present": "beschwert sich",
+  "preterite": "beschwerte sich",
+  "perfect": "hat sich beschwert",
+  "preposition": "über + Akk",
+  "translation": "quejarse de",
+  "level": "B1",
+  "example": "Die Nachbarn beschweren sich über den Lärm."
+ },
+ {
+  "type": "verb",
+  "word": "sich kümmern",
+  "present": "kümmert sich",
+  "preterite": "kümmerte sich",
+  "perfect": "hat sich gekümmert",
+  "preposition": "um + Akk",
+  "translation": "ocuparse de, cuidar de",
+  "level": "B1",
+  "example": "Wer kümmert sich um die Katze?"
+ },
+ {
+  "type": "verb",
+  "word": "sich gewöhnen",
+  "present": "gewöhnt sich",
+  "preterite": "gewöhnte sich",
+  "perfect": "hat sich gewöhnt",
+  "preposition": "an + Akk",
+  "translation": "acostumbrarse a",
+  "level": "B1",
+  "example": "Ich habe mich an das Wetter gewöhnt."
+ },
+ {
+  "type": "verb",
+  "word": "sich auseinandersetzen",
+  "present": "setzt sich auseinander",
+  "preterite": "setzte sich auseinander",
+  "perfect": "hat sich auseinandergesetzt",
+  "preposition": "mit + Dat",
+  "translation": "ocuparse a fondo de, confrontar",
+  "level": "C1",
+  "example": "Wir müssen uns mit dem Problem auseinandersetzen."
+ },
+ {
+  "type": "verb",
+  "word": "sich erinnern",
+  "present": "erinnert sich",
+  "preterite": "erinnerte sich",
+  "perfect": "hat sich erinnert",
+  "preposition": "an + Akk",
+  "translation": "acordarse de",
+  "level": "A2",
+  "example": "Ich erinnere mich gern an den Sommer."
+ },
+ {
+  "type": "verb",
+  "word": "sich ärgern",
+  "present": "ärgert sich",
+  "preterite": "ärgerte sich",
+  "perfect": "hat sich geärgert",
+  "preposition": "über + Akk",
+  "translation": "enfadarse por",
+  "level": "B1",
+  "example": "Ärgere dich nicht über Kleinigkeiten!"
+ },
+ {
+  "type": "verb",
+  "word": "sich sehnen",
+  "present": "sehnt sich",
+  "preterite": "sehnte sich",
+  "perfect": "hat sich gesehnt",
+  "preposition": "nach + Dat",
+  "translation": "anhelar, añorar",
+  "level": "C1",
+  "example": "Sie sehnt sich nach Ruhe."
+ },
+ {
+  "type": "verb",
+  "word": "sich bemühen",
+  "present": "bemüht sich",
+  "preterite": "bemühte sich",
+  "perfect": "hat sich bemüht",
+  "preposition": "um + Akk",
+  "translation": "esforzarse por",
+  "level": "B2",
+  "example": "Er bemüht sich um eine Lösung."
+ },
+ {
+  "type": "verb",
+  "word": "sich wenden",
+  "present": "wendet sich",
+  "preterite": "wandte sich",
+  "perfect": "hat sich gewandt",
+  "preposition": "an + Akk",
+  "translation": "dirigirse a",
+  "level": "C1",
+  "example": "Wenden Sie sich bitte an die Rezeption."
+ },
+ {
+  "type": "verb",
+  "word": "sich herausstellen",
+  "present": "stellt sich heraus",
+  "preterite": "stellte sich heraus",
+  "perfect": "hat sich herausgestellt",
+  "preposition": "",
+  "translation": "resultar (ser)",
+  "level": "C1",
+  "example": "Es stellte sich heraus, dass er recht hatte."
+ },
+ {
+  "type": "verb",
+  "word": "verzichten",
+  "present": "verzichtet",
+  "preterite": "verzichtete",
+  "perfect": "hat verzichtet",
+  "preposition": "auf + Akk",
+  "translation": "renunciar a",
+  "level": "B2",
+  "example": "Ich verzichte auf Zucker."
+ },
+ {
+  "type": "verb",
+  "word": "beitragen",
+  "present": "trägt bei",
+  "preterite": "trug bei",
+  "perfect": "hat beigetragen",
+  "preposition": "zu + Dat",
+  "translation": "contribuir a",
+  "level": "B2",
+  "example": "Jeder kann zum Klimaschutz beitragen."
+ },
+ {
+  "type": "verb",
+  "word": "abhängen",
+  "present": "hängt ab",
+  "preterite": "hing ab",
+  "perfect": "hat abgehangen",
+  "preposition": "von + Dat",
+  "translation": "depender de",
+  "level": "B1",
+  "example": "Das hängt vom Wetter ab."
+ },
+ {
+  "type": "verb",
+  "word": "zweifeln",
+  "present": "zweifelt",
+  "preterite": "zweifelte",
+  "perfect": "hat gezweifelt",
+  "preposition": "an + Dat",
+  "translation": "dudar de",
+  "level": "B2",
+  "example": "Ich zweifle an seiner Ehrlichkeit."
+ },
+ {
+  "type": "verb",
+  "word": "bestehen",
+  "present": "besteht",
+  "preterite": "bestand",
+  "perfect": "hat bestanden",
+  "preposition": "aus + Dat",
+  "translation": "consistir en, componerse de",
+  "level": "B1",
+  "example": "Das Team besteht aus fünf Leuten."
+ },
+ {
+  "type": "verb",
+  "word": "neigen",
+  "present": "neigt",
+  "preterite": "neigte",
+  "perfect": "hat geneigt",
+  "preposition": "zu + Dat",
+  "translation": "tender a",
+  "level": "C1",
+  "example": "Er neigt zu Übertreibungen."
+ },
+ {
+  "type": "verb",
+  "word": "scheitern",
+  "present": "scheitert",
+  "preterite": "scheiterte",
+  "perfect": "ist gescheitert",
+  "preposition": "an + Dat",
+  "translation": "fracasar (por)",
+  "level": "B2",
+  "example": "Das Projekt ist am Geld gescheitert."
+ },
+ {
+  "type": "verb",
+  "word": "überzeugen",
+  "present": "überzeugt",
+  "preterite": "überzeugte",
+  "perfect": "hat überzeugt",
+  "preposition": "von + Dat",
+  "translation": "convencer de",
+  "level": "B1",
+  "example": "Sie hat mich von ihrer Idee überzeugt."
+ },
+ {
+  "type": "verb",
+  "word": "appellieren",
+  "present": "appelliert",
+  "preterite": "appellierte",
+  "perfect": "hat appelliert",
+  "preposition": "an + Akk",
+  "translation": "apelar a",
+  "level": "C1",
+  "example": "Er appelliert an die Vernunft."
+ },
+ {
+  "type": "verb",
+  "word": "hinweisen",
+  "present": "weist hin",
+  "preterite": "wies hin",
+  "perfect": "hat hingewiesen",
+  "preposition": "auf + Akk",
+  "translation": "señalar, advertir de",
+  "level": "B2",
+  "example": "Ich möchte auf einen Fehler hinweisen."
+ },
+ {
+  "type": "verb",
+  "word": "vorwerfen",
+  "present": "wirft vor",
+  "preterite": "warf vor",
+  "perfect": "hat vorgeworfen",
+  "preposition": "",
+  "translation": "reprochar",
+  "level": "C1",
+  "example": "Man wirft ihm Unehrlichkeit vor."
+ },
+ {
+  "type": "verb",
+  "word": "bewältigen",
+  "present": "bewältigt",
+  "preterite": "bewältigte",
+  "perfect": "hat bewältigt",
+  "preposition": "",
+  "translation": "superar, hacer frente a",
+  "level": "C1",
+  "example": "Wir haben die Krise gemeinsam bewältigt."
+ },
+ {
+  "type": "verb",
+  "word": "befürchten",
+  "present": "befürchtet",
+  "preterite": "befürchtete",
+  "perfect": "hat befürchtet",
+  "preposition": "",
+  "translation": "temer",
+  "level": "B2",
+  "example": "Ich befürchte, dass es regnen wird."
+ },
+ {
+  "type": "verb",
+  "word": "verdrängen",
+  "present": "verdrängt",
+  "preterite": "verdrängte",
+  "perfect": "hat verdrängt",
+  "preposition": "",
+  "translation": "desplazar; reprimir (recuerdos)",
+  "level": "C1",
+  "example": "Er hat die Erinnerung lange verdrängt."
+ },
+ {
+  "type": "verb",
+  "word": "unterstellen",
+  "present": "unterstellt",
+  "preterite": "unterstellte",
+  "perfect": "hat unterstellt",
+  "preposition": "",
+  "translation": "atribuir (malas intenciones), insinuar",
+  "level": "C1",
+  "example": "Du unterstellst mir böse Absichten."
+ },
+ {
+  "type": "verb",
+  "word": "einräumen",
+  "present": "räumt ein",
+  "preterite": "räumte ein",
+  "perfect": "hat eingeräumt",
+  "preposition": "",
+  "translation": "admitir, reconocer",
+  "level": "C1",
+  "example": "Sie räumte ein, einen Fehler gemacht zu haben."
+ },
+ {
+  "type": "verb",
+  "word": "erwägen",
+  "present": "erwägt",
+  "preterite": "erwog",
+  "perfect": "hat erwogen",
+  "preposition": "",
+  "translation": "considerar, sopesar",
+  "level": "C1",
+  "example": "Wir erwägen, nach Hamburg zu ziehen."
+ },
+ {
+  "type": "verb",
+  "word": "verschieben",
+  "present": "verschiebt",
+  "preterite": "verschob",
+  "perfect": "hat verschoben",
+  "preposition": "",
+  "translation": "aplazar",
+  "level": "B1",
+  "example": "Das Treffen wird auf Montag verschoben."
+ },
+ {
+  "type": "verb",
+  "word": "vermeiden",
+  "present": "vermeidet",
+  "preterite": "vermied",
+  "perfect": "hat vermieden",
+  "preposition": "",
+  "translation": "evitar",
+  "level": "B1",
+  "example": "Ich vermeide es, nachts zu fahren."
+ },
+ {
+  "type": "verb",
+  "word": "gelingen",
+  "present": "gelingt",
+  "preterite": "gelang",
+  "perfect": "ist gelungen",
+  "preposition": "",
+  "translation": "salir bien, lograr",
+  "level": "B1",
+  "example": "Der Kuchen ist mir gut gelungen."
+ },
+ {
+  "type": "verb",
+  "word": "aufgeben",
+  "present": "gibt auf",
+  "preterite": "gab auf",
+  "perfect": "hat aufgegeben",
+  "preposition": "",
+  "translation": "rendirse, abandonar",
+  "level": "B1",
+  "example": "Gib nicht so schnell auf!"
+ },
+ {
+  "type": "verb",
+  "word": "schweigen",
+  "present": "schweigt",
+  "preterite": "schwieg",
+  "perfect": "hat geschwiegen",
+  "preposition": "",
+  "translation": "callar",
+  "level": "B2",
+  "example": "Er schwieg den ganzen Abend."
+ },
+ {
+  "type": "verb",
+  "word": "erschrecken",
+  "present": "erschrickt",
+  "preterite": "erschrak",
+  "perfect": "ist erschrocken",
+  "preposition": "",
+  "translation": "asustarse",
+  "level": "C1",
+  "example": "Ich bin furchtbar erschrocken."
+ },
+ {
+  "type": "verb",
+  "word": "verschwinden",
+  "present": "verschwindet",
+  "preterite": "verschwand",
+  "perfect": "ist verschwunden",
+  "preposition": "",
+  "translation": "desaparecer",
+  "level": "B1",
+  "example": "Meine Brille ist verschwunden."
+ },
+ {
+  "type": "verb",
+  "word": "ausweichen",
+  "present": "weicht aus",
+  "preterite": "wich aus",
+  "perfect": "ist ausgewichen",
+  "preposition": "",
+  "translation": "esquivar, eludir",
+  "level": "C1",
+  "example": "Er ist meiner Frage ausgewichen."
+ },
+ {
+  "type": "verb",
+  "word": "zögern",
+  "present": "zögert",
+  "preterite": "zögerte",
+  "perfect": "hat gezögert",
+  "preposition": "",
+  "translation": "dudar, vacilar",
+  "level": "B2",
+  "example": "Sie zögerte keine Sekunde."
+ },
+ {
+  "type": "adjective",
+  "word": "zuverlässig",
+  "comparative": "zuverlässiger",
+  "superlative": "am zuverlässigsten",
+  "translation": "fiable",
+  "level": "B1",
+  "example": "Er ist ein sehr zuverlässiger Kollege."
+ },
+ {
+  "type": "adjective",
+  "word": "gewissenhaft",
+  "comparative": "gewissenhafter",
+  "superlative": "am gewissenhaftesten",
+  "translation": "concienzudo",
+  "level": "C1",
+  "example": "Sie arbeitet äußerst gewissenhaft."
+ },
+ {
+  "type": "adjective",
+  "word": "nachhaltig",
+  "comparative": "nachhaltiger",
+  "superlative": "am nachhaltigsten",
+  "translation": "sostenible; duradero",
+  "level": "B2",
+  "example": "Wir wollen nachhaltiger leben."
+ },
+ {
+  "type": "adjective",
+  "word": "vielseitig",
+  "comparative": "vielseitiger",
+  "superlative": "am vielseitigsten",
+  "translation": "polifacético, versátil",
+  "level": "B2",
+  "example": "Sie ist eine vielseitige Künstlerin."
+ },
+ {
+  "type": "adjective",
+  "word": "anspruchsvoll",
+  "comparative": "anspruchsvoller",
+  "superlative": "am anspruchsvollsten",
+  "translation": "exigente",
+  "level": "B2",
+  "example": "Die Aufgabe ist sehr anspruchsvoll."
+ },
+ {
+  "type": "adjective",
+  "word": "gelassen",
+  "comparative": "gelassener",
+  "superlative": "am gelassensten",
+  "translation": "sereno, tranquilo",
+  "level": "C1",
+  "example": "Er bleibt auch unter Druck gelassen."
+ },
+ {
+  "type": "adjective",
+  "word": "umständlich",
+  "comparative": "umständlicher",
+  "superlative": "am umständlichsten",
+  "translation": "engorroso, complicado",
+  "level": "B2",
+  "example": "Das Formular ist furchtbar umständlich."
+ },
+ {
+  "type": "adjective",
+  "word": "verlegen",
+  "comparative": "verlegener",
+  "superlative": "am verlegensten",
+  "translation": "cohibido, avergonzado",
+  "level": "C1",
+  "example": "Sie lächelte verlegen."
+ },
+ {
+  "type": "adjective",
+  "word": "ehrgeizig",
+  "comparative": "ehrgeiziger",
+  "superlative": "am ehrgeizigsten",
+  "translation": "ambicioso",
+  "level": "B2",
+  "example": "Das ist ein ehrgeiziges Ziel."
+ },
+ {
+  "type": "adjective",
+  "word": "nachdenklich",
+  "comparative": "nachdenklicher",
+  "superlative": "am nachdenklichsten",
+  "translation": "pensativo",
+  "level": "B2",
+  "example": "Der Film hat mich nachdenklich gemacht."
+ },
+ {
+  "type": "adjective",
+  "word": "zurückhaltend",
+  "comparative": "zurückhaltender",
+  "superlative": "am zurückhaltendsten",
+  "translation": "reservado",
+  "level": "B2",
+  "example": "Am Anfang war sie eher zurückhaltend."
+ },
+ {
+  "type": "adjective",
+  "word": "gründlich",
+  "comparative": "gründlicher",
+  "superlative": "am gründlichsten",
+  "translation": "minucioso, a fondo",
+  "level": "B2",
+  "example": "Lies den Text gründlich."
+ },
+ {
+  "type": "adjective",
+  "word": "leichtsinnig",
+  "comparative": "leichtsinniger",
+  "superlative": "am leichtsinnigsten",
+  "translation": "imprudente",
+  "level": "C1",
+  "example": "Das war ziemlich leichtsinnig von dir."
+ },
+ {
+  "type": "adjective",
+  "word": "eigenwillig",
+  "comparative": "eigenwilliger",
+  "superlative": "am eigenwilligsten",
+  "translation": "peculiar; obstinado",
+  "level": "C1",
+  "example": "Er hat einen eigenwilligen Stil."
+ },
+ {
+  "type": "adjective",
+  "word": "unverschämt",
+  "comparative": "unverschämter",
+  "superlative": "am unverschämtesten",
+  "translation": "descarado",
+  "level": "B2",
+  "example": "Das ist ein unverschämter Preis!"
+ },
+ {
+  "type": "adjective",
+  "word": "bescheiden",
+  "comparative": "bescheidener",
+  "superlative": "am bescheidensten",
+  "translation": "modesto",
+  "level": "B2",
+  "example": "Trotz ihres Erfolgs ist sie bescheiden geblieben."
+ },
+ {
+  "type": "adjective",
+  "word": "vorsichtig",
+  "comparative": "vorsichtiger",
+  "superlative": "am vorsichtigsten",
+  "translation": "prudente, cuidadoso",
+  "level": "A2",
+  "example": "Fahr bitte vorsichtig!"
+ },
+ {
+  "type": "adjective",
+  "word": "ausgeprägt",
+  "comparative": "ausgeprägter",
+  "superlative": "am ausgeprägtesten",
+  "translation": "marcado, pronunciado",
+  "level": "C1",
+  "example": "Er hat einen ausgeprägten Sinn für Humor."
+ },
+ {
+  "type": "adjective",
+  "word": "heikel",
+  "comparative": "heikler",
+  "superlative": "am heikelsten",
+  "translation": "delicado, espinoso",
+  "level": "C1",
+  "example": "Das ist ein heikles Thema."
+ },
+ {
+  "type": "adjective",
+  "word": "erschöpft",
+  "comparative": "erschöpfter",
+  "superlative": "am erschöpftesten",
+  "translation": "agotado",
+  "level": "B2",
+  "example": "Nach der Wanderung waren wir erschöpft."
+ },
+ {
+  "type": "adjective",
+  "word": "empfindlich",
+  "comparative": "empfindlicher",
+  "superlative": "am empfindlichsten",
+  "translation": "sensible, delicado",
+  "level": "B2",
+  "example": "Meine Haut ist sehr empfindlich."
+ },
+ {
+  "type": "adjective",
+  "word": "hartnäckig",
+  "comparative": "hartnäckiger",
+  "superlative": "am hartnäckigsten",
+  "translation": "tenaz, persistente",
+  "level": "C1",
+  "example": "Die Erkältung ist hartnäckig."
+ },
+ {
+  "type": "adjective",
+  "word": "angemessen",
+  "comparative": "angemessener",
+  "superlative": "am angemessensten",
+  "translation": "adecuado",
+  "level": "B2",
+  "example": "Der Preis ist angemessen."
+ },
+ {
+  "type": "adjective",
+  "word": "überwältigend",
+  "comparative": "",
+  "superlative": "",
+  "translation": "abrumador",
+  "level": "C1",
+  "example": "Die Aussicht war überwältigend."
+ },
+ {
+  "type": "adjective",
+  "word": "vergeblich",
+  "comparative": "",
+  "superlative": "",
+  "translation": "en vano, inútil",
+  "level": "C1",
+  "example": "Alle Versuche waren vergeblich."
+ },
+ {
+  "type": "adjective",
+  "word": "maßgeblich",
+  "comparative": "",
+  "superlative": "",
+  "translation": "decisivo, determinante",
+  "level": "C1",
+  "example": "Sie war maßgeblich am Erfolg beteiligt."
+ },
+ {
+  "type": "other",
+  "word": "allerdings",
+  "translation": "sin embargo; desde luego",
+  "level": "B1",
+  "example": "Das Hotel ist schön, allerdings etwas teuer."
+ },
+ {
+  "type": "adverb",
+  "word": "dennoch",
+  "translation": "no obstante, aun así",
+  "level": "B2",
+  "example": "Es regnete, dennoch gingen wir spazieren."
+ },
+ {
+  "type": "adverb",
+  "word": "ohnehin",
+  "translation": "de todos modos",
+  "level": "C1",
+  "example": "Ich muss ohnehin in die Stadt."
+ },
+ {
+  "type": "other",
+  "word": "zumal",
+  "translation": "sobre todo porque",
+  "level": "C1",
+  "example": "Ich bleibe zu Hause, zumal es regnet."
+ },
+ {
+  "type": "adverb",
+  "word": "einigermaßen",
+  "translation": "más o menos, hasta cierto punto",
+  "level": "B2",
+  "example": "Mir geht es wieder einigermaßen gut."
+ },
+ {
+  "type": "adverb",
+  "word": "keineswegs",
+  "translation": "de ninguna manera",
+  "level": "B2",
+  "example": "Das ist keineswegs selbstverständlich."
+ }
+]
