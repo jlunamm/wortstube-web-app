@@ -27,10 +27,8 @@ export default {
       exercise: null, answered: false, result: null, picked: null, typed: '', revealed: false,
       recordAtStart: record_(), newRecord: false, roundDone: false,
     };
-    let advanceTimer = null;
 
     const nextExercise = () => {
-      clearTimeout(advanceTimer);
       if (roundLength() && session.answeredCount >= roundLength()) { session.roundDone = true; paint(); return; }
       const word = pickWord(poolFor(filter), session.recentIds);
       session.exercise = word ? makeExercise(word) : null;
@@ -59,8 +57,7 @@ export default {
         session.streak = 0;
       }
       record(session.exercise, correct);
-      paint();
-      if (correct && CHOICE_KINDS.includes(session.exercise.kind)) advanceTimer = setTimeout(nextExercise, 1100);
+      paint(); // no automatic advance: the learner moves on with "Nächstes Wort"
     };
 
     const restart = () => {
@@ -229,7 +226,7 @@ export default {
           </div>
           <div style="min-height:64px;display:flex;flex-direction:column;justify-content:flex-end">${feedbackHtml(ex)}</div>
           ${controlsHtml(ex)}
-          ${session.answered ? `<div class="grid2"><button type="button" class="btn" data-say>${ICONS.speaker}Anhören</button><button type="button" class="btn dark" data-next>Weiter</button></div>` : ''}
+          ${session.answered ? `<div class="grid2"><button type="button" class="btn" data-say>${ICONS.speaker}Anhören</button><button type="button" class="btn dark" data-next>Nächstes Wort</button></div>` : ''}
         </div>`;
 
       root.querySelector('[data-filter]').onclick = openFilter;
@@ -264,16 +261,14 @@ export default {
       const nextButton = root.querySelector('[data-next]');
       if (nextButton) {
         nextButton.onclick = () => nextExercise();
-        if (!session.result.correct || !CHOICE_KINDS.includes(ex.kind)) nextButton.focus({ preventScroll: true });
+        nextButton.focus({ preventScroll: true });
       }
       const sayButton = root.querySelector('[data-say]');
       if (sayButton) sayButton.onclick = () => {
-        clearTimeout(advanceTimer);
-        speak(ex.kind === 'case' ? ex.before + (ex.capitalize ? capitalize(ex.answer) : ex.answer) + ex.after : wordPlain(ex.word));
+          speak(ex.kind === 'case' ? ex.before + (ex.capitalize ? capitalize(ex.answer) : ex.answer) + ex.after : wordPlain(ex.word));
       };
     };
 
     nextExercise();
-    return () => clearTimeout(advanceTimer);
   },
 };

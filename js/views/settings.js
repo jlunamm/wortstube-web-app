@@ -6,7 +6,7 @@ import { toast, confirmDialog } from '../ui.js';
 import { mountSyncLine } from './common.js';
 import { loadBaseVocabulary } from '../base-vocab.js';
 
-const APP_VERSION = '1.1.1';
+const APP_VERSION = '1.1.2';
 const XLSX_LIBRARY_URL = 'https://cdn.jsdelivr.net/npm/xlsx@0.18.5/dist/xlsx.full.min.js';
 
 // ---------- Import / export ----------
