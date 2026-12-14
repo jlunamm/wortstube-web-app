@@ -1,5 +1,5 @@
 // Local storage (offline first) plus the queue of changes waiting to be synced.
-import { uuid, now, wordKey, searchKey } from './util.js';
+import { uuid, now, wordKey, searchKey, normalizeWord } from './util.js';
 
 const STORAGE_KEY = 'wortstube.data.v1';
 
@@ -29,6 +29,7 @@ export function load() {
     if (raw) {
       const parsed = JSON.parse(raw);
       state = { ...state, ...parsed, settings: { ...DEFAULT_SETTINGS, ...(parsed.settings || {}) } };
+      repairWords(Object.values(state.words));
     }
   } catch (e) {
     console.error('Could not read local data', e);
@@ -41,6 +42,27 @@ function persist() {
   } catch (e) {
     console.error('Could not save local data', e);
   }
+}
+
+/**
+ * Fixes words in an old format (e.g. type "Substantiv" from the first sheet) and queues them,
+ * so the corrected values are written back to the Google Sheet on the next sync.
+ */
+function repairWords(words) {
+  let repaired = 0;
+  const t = now();
+  for (const w of words) {
+    if (normalizeWord(w)) {
+      w.updated = t;
+      enqueueWord(w);
+      repaired++;
+    }
+  }
+  if (repaired) {
+    console.info(`Repaired ${repaired} words`);
+    persist();
+  }
+  return repaired;
 }
 
 // ---------- Reading ----------
@@ -137,6 +159,7 @@ export function applyServer(rows, serverSettings, sentQueue) {
   }
   const words = {};
   rows.forEach(r => { words[r.id] = r; });
+  const repaired = repairWords(rows);
   // local changes that are still waiting win
   for (const op of Object.values(state.queue)) {
     if (op.kind === 'word') words[op.word.id] = op.word;
@@ -148,6 +171,7 @@ export function applyServer(rows, serverSettings, sentQueue) {
   state.lastSync = now();
   persist();
   emit('sync');
+  if (repaired) emit('word'); // triggers another sync that writes the repaired words back
 }
 
 // ---------- Duplicates and search ----------

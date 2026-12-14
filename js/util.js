@@ -8,6 +8,38 @@ export const LEVELS = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
 export const ARTICLES = ['der', 'die', 'das'];
 export const MAX_STAGE = 5;
 
+// Type names that may come from older sheets or imports (German or English) → internal type.
+const TYPE_ALIASES = {
+  noun: 'noun', substantiv: 'noun', nomen: 'noun', sustantivo: 'noun',
+  verb: 'verb', verbo: 'verb',
+  adjective: 'adjective', adjektiv: 'adjective', adjetivo: 'adjective',
+  adverb: 'adverb', adverbio: 'adverb',
+  other: 'other', andere: 'other', otro: 'other',
+};
+
+/** Internal type for any known spelling; nouns are recognised by their article if the type is unknown. */
+export function normalizeType(value, article = '') {
+  const known = TYPE_ALIASES[String(value ?? '').trim().toLowerCase()];
+  if (known) return known;
+  return ARTICLES.includes(String(article).trim().toLowerCase()) ? 'noun' : 'other';
+}
+
+/**
+ * Brings a word from any source (old sheet, import, server) into the internal format.
+ * Returns true when something had to be corrected.
+ */
+export function normalizeWord(w) {
+  const before = `${w.type}|${w.article}|${w.level}`;
+  w.article = String(w.article ?? '').trim().toLowerCase();
+  if (!ARTICLES.includes(w.article)) w.article = '';
+  w.type = normalizeType(w.type, w.article);
+  if (w.type !== 'noun') w.article = '';
+  const level = String(w.level ?? '').trim().toUpperCase();
+  w.level = LEVELS.includes(level) ? level : (w.level ? 'B1' : '');
+  for (const k of ['stage', 'articleStreak', 'correct', 'wrong']) w[k] = Number(w[k]) || 0;
+  return before !== `${w.type}|${w.article}|${w.level}`;
+}
+
 export function escapeHtml(v) {
   return String(v ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 }
@@ -49,14 +81,14 @@ export function answerKey(s) {
 
 /** "die Bibliothek" with a coloured article, as HTML. */
 export function wordTitle(w) {
-  if (w.type === 'noun' && w.article) {
+  if (ARTICLES.includes(w.article)) {
     return `<span class="art art-${esc(w.article)}">${esc(w.article)}</span> ${esc(w.word)}`;
   }
   return esc(w.word);
 }
 
 export function wordPlain(w) {
-  return (w.type === 'noun' && w.article ? w.article + ' ' : '') + w.word;
+  return (ARTICLES.includes(w.article) ? w.article + ' ' : '') + w.word;
 }
 
 export function shuffle(arr) {

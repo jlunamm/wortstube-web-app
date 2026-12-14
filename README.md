@@ -95,7 +95,7 @@ Para probar el diccionario dentro del editor de Apps Script, ejecuta `testLookup
 
 ## 5. Actualizar la app
 
-Tras cambiar archivos, sube `CACHE_VERSION` en `sw.js` (por ejemplo `wortstube-v1.1.1`) y súbelo a GitHub. El iPhone carga la versión nueva la segunda vez que abras la app.
+Tras cambiar archivos, sube `CACHE_VERSION` en `sw.js` (por ejemplo `wortstube-v1.1.2`) y súbelo a GitHub. El iPhone carga la versión nueva la segunda vez que abras la app.
 
 ## Importar las palabras de la app antigua
 

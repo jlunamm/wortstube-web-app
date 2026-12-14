@@ -1,12 +1,12 @@
 // "Einstellungen" – name, connection to the Google Sheet (URL + secret), import/export, reset.
 import * as store from '../store.js';
 import * as api from '../api.js';
-import { esc, ICONS, TYPES, LEVELS } from '../util.js';
+import { esc, ICONS, normalizeWord } from '../util.js';
 import { toast, confirmDialog } from '../ui.js';
 import { mountSyncLine } from './common.js';
 import { loadBaseVocabulary } from '../base-vocab.js';
 
-const APP_VERSION = '1.1.0';
+const APP_VERSION = '1.1.1';
 const XLSX_LIBRARY_URL = 'https://cdn.jsdelivr.net/npm/xlsx@0.18.5/dist/xlsx.full.min.js';
 
 // ---------- Import / export ----------
@@ -28,13 +28,6 @@ const HEADER_TO_FIELD = {
   superlative: 'superlative', superlativ: 'superlative',
   example: 'example', beispiel: 'example',
   note: 'note', notiz: 'note',
-};
-const TYPE_ALIASES = {
-  noun: 'noun', substantiv: 'noun', nomen: 'noun',
-  verb: 'verb',
-  adjective: 'adjective', adjektiv: 'adjective',
-  adverb: 'adverb',
-  other: 'other', andere: 'other',
 };
 
 function loadScript(src) {
@@ -84,11 +77,8 @@ function rowsToWords(rows) {
     const w = {};
     fields.forEach((field, i) => { if (field) w[field] = String(row[i] ?? '').trim(); });
     if (!w.word) continue;
-    const article = (w.article || '').toLowerCase();
-    w.article = ['der', 'die', 'das'].includes(article) ? article : '';
-    w.type = TYPE_ALIASES[(w.type || '').toLowerCase()] || (w.article ? 'noun' : 'other');
-    if (!TYPES.includes(w.type)) w.type = 'other';
-    w.level = LEVELS.includes((w.level || '').toUpperCase()) ? w.level.toUpperCase() : 'B1';
+    w.level = w.level || 'B1';
+    normalizeWord(w);
     words.push(w);
   }
   return words;

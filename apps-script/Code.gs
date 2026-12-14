@@ -23,6 +23,25 @@ const FIELDS = [
   'stage', 'articleStreak', 'correct', 'wrong', 'lastPracticed', 'created', 'updated', 'deleted'
 ];
 const NUMERIC_FIELDS = { stage: true, articleStreak: true, correct: true, wrong: true };
+const ARTICLES = ['der', 'die', 'das'];
+const LEVELS = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
+
+// Values and column names of the first (German) version of the sheet → current names.
+const TYPE_ALIASES = {
+  noun: 'noun', substantiv: 'noun', nomen: 'noun',
+  verb: 'verb',
+  adjective: 'adjective', adjektiv: 'adjective',
+  adverb: 'adverb',
+  other: 'other', andere: 'other',
+};
+const LEGACY_HEADERS = {
+  typ: 'type', niveau: 'level', wort: 'word', artikel: 'article', genitiv: 'genitive', uebersetzung: 'translation',
+  beispiel: 'example', praesens: 'present', praeteritum: 'preterite', perfekt: 'perfect', praeposition: 'preposition',
+  komparativ: 'comparative', superlativ: 'superlative', notiz: 'note', formen: 'forms', stufe: 'stage',
+  artikelSerie: 'articleStreak', richtig: 'correct', falsch: 'wrong', zuletzt: 'lastPracticed', erstellt: 'created',
+  geaendert: 'updated', geloescht: 'deleted',
+};
+const LEGACY_SHEET_WORDS = 'Woerter';
 const PURGE_AFTER_DAYS = 60; // soft-deleted rows are removed for good after this many days
 const MIN_SECRET_LENGTH = 16;
 
@@ -32,10 +51,15 @@ const MIN_SECRET_LENGTH = 16;
 
 function setup() {
   const ss = SpreadsheetApp.getActiveSpreadsheet();
+  // the first version of the sheet called the tab "Woerter": rename it instead of starting empty
+  const legacy = ss.getSheetByName(LEGACY_SHEET_WORDS);
+  if (legacy && !ss.getSheetByName(SHEET_WORDS)) legacy.setName(SHEET_WORDS);
   const words = ss.getSheetByName(SHEET_WORDS) || ss.insertSheet(SHEET_WORDS);
   words.getRange(1, 1, words.getMaxRows(), FIELDS.length).setNumberFormat('@');
-  words.getRange(1, 1, 1, FIELDS.length).setValues([FIELDS]).setFontWeight('bold').setBackground('#EFE5D4');
+  if (words.getLastRow() === 0) words.getRange(1, 1, 1, FIELDS.length).setValues([FIELDS]);
+  words.getRange(1, 1, 1, words.getLastColumn()).setFontWeight('bold').setBackground('#EFE5D4');
   words.setFrozenRows(1);
+  readWords_(); // renames old column names and adds missing columns
 
   const settings = ss.getSheetByName(SHEET_SETTINGS) || ss.insertSheet(SHEET_SETTINGS);
   settings.getRange(1, 1, settings.getMaxRows(), 3).setNumberFormat('@');
@@ -109,24 +133,38 @@ function cellToString_(v) {
 function readWords_() {
   const sh = sheet_(SHEET_WORDS);
   const values = sh.getDataRange().getValues();
-  const header = values[0].map(String);
-  // add missing columns (in case the sheet is older than this script)
-  FIELDS.forEach(function (f) {
-    if (header.indexOf(f) === -1) {
-      header.push(f);
-      sh.getRange(1, header.length).setValue(f).setFontWeight('bold');
-    }
-  });
+  const original = values[0].map(String);
+  // rename old German column names, then add missing columns
+  const header = original.map(function (h) { return LEGACY_HEADERS[h] || h; });
+  FIELDS.forEach(function (f) { if (header.indexOf(f) === -1) header.push(f); });
+  if (header.join('|') !== original.join('|')) {
+    sh.getRange(1, 1, 1, header.length).setValues([header]).setFontWeight('bold');
+  }
   const idCol = header.indexOf('id');
   const rows = [];
+  let needsRewrite = false;
   for (let i = 1; i < values.length; i++) {
     const r = values[i];
     if (!r[idCol]) continue;
     const o = {};
     header.forEach(function (h, j) { if (h) o[h] = cellToString_(r[j]); });
-    rows.push(rowToWord_(o));
+    const word = rowToWord_(o);
+    if (normalizeWord_(word)) needsRewrite = true;
+    rows.push(word);
   }
-  return { sh: sh, header: header, rows: rows };
+  return { sh: sh, header: header, rows: rows, needsRewrite: needsRewrite };
+}
+
+/** Fixes values from the first version of the sheet (e.g. type "Substantiv"). Returns true if it changed something. */
+function normalizeWord_(w) {
+  const before = w.type + '|' + w.article + '|' + w.level;
+  w.article = String(w.article || '').trim().toLowerCase();
+  if (ARTICLES.indexOf(w.article) === -1) w.article = '';
+  w.type = TYPE_ALIASES[String(w.type || '').trim().toLowerCase()] || (w.article ? 'noun' : 'other');
+  if (w.type !== 'noun') w.article = '';
+  const level = String(w.level || '').trim().toUpperCase();
+  w.level = LEVELS.indexOf(level) !== -1 ? level : (w.level ? 'B1' : '');
+  return before !== w.type + '|' + w.article + '|' + w.level;
 }
 
 function rowToWord_(o) {
@@ -165,7 +203,7 @@ function sync_(ops) {
     const data = readWords_();
     const indexById = {};
     data.rows.forEach(function (r, i) { indexById[r.id] = i; });
-    let changed = false;
+    let changed = data.needsRewrite; // write back values that had to be corrected
     let incomingSettings = null;
 
     ops.forEach(function (op) {
@@ -173,13 +211,15 @@ function sync_(ops) {
       if (op.kind !== 'word' || !op.word || !op.word.id) return;
       const w = op.word;
       const idx = indexById[w.id];
+      const incoming = rowToWord_(normalizeIncoming_(w));
+      normalizeWord_(incoming);
       if (idx === undefined) {
-        data.rows.push(rowToWord_(normalizeIncoming_(w)));
+        data.rows.push(incoming);
         indexById[w.id] = data.rows.length - 1;
         changed = true;
       } else if (String(w.updated || '') >= String(data.rows[idx].updated || '')) {
         // last write wins
-        data.rows[idx] = rowToWord_(normalizeIncoming_(w));
+        data.rows[idx] = incoming;
         changed = true;
       }
     });

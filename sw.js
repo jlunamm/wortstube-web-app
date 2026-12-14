@@ -1,6 +1,6 @@
 // Service worker: makes the app work offline.
 // Bump CACHE_VERSION after every change, so the iPhone loads the new files.
-const CACHE_VERSION = 'wortstube-v1.1.0';
+const CACHE_VERSION = 'wortstube-v1.1.1';
 const FONT_CACHE = 'wortstube-fonts';
 const APP_FILES = [
   './',
